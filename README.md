@@ -9,3 +9,4 @@ momentum damped in downtrends plus washout entries, gross
 exposure scaled by market breadth, cap 24 percent, drift
 band against fee drag, brake at 10 percent drawdown far
 inside the 25 percent guardrail. Robustness over rank.
+Mostly cash in broad decline by construction.
